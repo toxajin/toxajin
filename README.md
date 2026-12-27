@@ -6,7 +6,7 @@ I co-founded [Knota](https://knota.ca/), where I lead engineering across four pr
 
 At KLS Earthworks, I built the employee portal, rolled out live dispatch, automated driver timekeeping and mentored two developers.
 
-[Portfolio](https://knota.ca/) · [Try an invoice review](https://knota.io/product/) · [Milepost source](https://github.com/toxajin/milepost) · [LinkedIn](https://www.linkedin.com/in/anton-shiriaev-287043249/) · [Email](mailto:anton.v.shiriaev@gmail.com)
+[Portfolio](https://knota.ca/) · [Try an invoice review](https://knota.io/product/) · [LinkedIn](https://www.linkedin.com/in/anton-shiriaev-287043249/) · [Email](mailto:anton.v.shiriaev@gmail.com)
 
 ## Knota
 
@@ -78,14 +78,6 @@ I built our website, wrote VBA tools for business documents and supplier reports
 **May 2014 to July 2017**
 
 I managed client accounts, prepared underwriting applications and supported policy renewals for individuals and businesses.
-
-## Public code
-
-### [Milepost](https://github.com/toxajin/milepost) · Independent interview project
-
-I built a fleet mileage application with fictional trips. Reviewers can resolve ambiguous driver matches, investigate distance discrepancies and approve eligible trips. The import logic checks trip IDs and versions so replaying a report leaves the trip count unchanged.
-
-The full app uses a Next.js frontend, a NestJS API, PostgreSQL transactions, Redis and BullMQ workers. The repository includes a Docker setup, a guided code tour, architecture notes, GitHub Actions and tests with Vitest and Playwright.
 
 ## Technical skills
 
